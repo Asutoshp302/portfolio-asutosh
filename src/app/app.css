@@ -1,0 +1,45 @@
+.glass-divider {
+  width: 100%;
+  height: 1px;
+  margin: 0;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+
+  box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.12),
+    0 0 20px rgba(59, 130, 246, 0.15);
+
+  backdrop-filter: blur(6px);
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+body {
+  margin: 0;
+}
+
+app-hero {
+  display: block;
+  padding-top: 70px; /* header height */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+

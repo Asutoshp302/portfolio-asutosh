@@ -1,0 +1,82 @@
+.education {
+  padding: 120px 80px;
+  background: #000;
+  color: #e5e7eb;
+}
+
+.section-title {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 48px;
+}
+
+.education-list {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* CARD */
+.edu-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.05),
+    rgba(255,255,255,0.02)
+  );
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 26px 28px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.4);
+}
+
+/* HEADER */
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.edu-header h3 {
+  font-size: 20px;
+  color: #fff;
+}
+
+.duration {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* TEXT */
+.degree {
+  font-size: 15px;
+  font-weight: 500;
+  color: #60a5fa;
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .education {
+    padding: 80px 24px;
+  }
+
+  .edu-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

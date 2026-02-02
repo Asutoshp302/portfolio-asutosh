@@ -1,0 +1,47 @@
+<div class="carousel-wrapper">
+  <button class="nav-btn left" (click)="scrollLeft()">❮</button>
+
+  <div
+    class="slider"
+    #slider
+    (mouseenter)="pauseAutoScroll()"
+    (mouseleave)="resumeAutoScroll()"
+  >
+   <div
+  class="tech-card"
+  *ngFor="let tech of techStack"
+  (mouseenter)="pauseAutoScroll()"
+  (mouseleave)="resumeAutoScroll()"
+  (click)="openModal(tech)"
+>
+
+
+      <img [src]="tech.icon" />
+      <span>{{ tech.name }}</span>
+    </div>
+  </div>
+
+  <button class="nav-btn right" (click)="scrollRight()">❯</button>
+</div>
+<!-- TECH PREVIEW MODAL -->
+<div class="backdrop" *ngIf="selectedTech">
+  <div class="modal">
+    <h2>{{ selectedTech.name }}</h2>
+
+    <p><strong>Experience:</strong> {{ selectedTech.experience }}</p>
+    <p>{{ selectedTech.description }}</p>
+
+    <h4>Used At</h4>
+    <ul>
+      <li *ngFor="let c of selectedTech.usedIn">{{ c }}</li>
+    </ul>
+
+    <h4>Tools</h4>
+    <ul>
+      <li *ngFor="let t of selectedTech.tools">{{ t }}</li>
+    </ul>
+
+    <button (click)="closeModal()">Close</button>
+  </div>
+</div>
+

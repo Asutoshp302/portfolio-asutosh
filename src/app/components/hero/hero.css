@@ -1,0 +1,219 @@
+.hero {
+
+ grid-template-columns: 1fr 1fr;
+
+  min-height: 100vh;
+  padding: 120px 80px;
+  display: grid;
+  align-items: center;
+  background: radial-gradient(circle at top left, #0a0a0a, #000);
+}
+
+/* ---------------- LEFT ---------------- */
+.hero-left h1 {
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.hero-left h2 {
+  font-size: 28px;
+  color: #22d3ee;
+  margin-bottom: 16px;
+}
+
+.cursor {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+.tagline {
+  max-width: 420px;
+  color: #9ca3af;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* ---------------- RIGHT ---------------- */
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tech-glass {
+  position: relative;
+  width: 420px;
+  height: 420px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 0 60px rgba(34, 211, 238, 0.12),
+    inset 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+/* ---------------- ICON BASE ---------------- */
+.tech-icon {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  filter: drop-shadow(0 0 8px rgba(34, 211, 238, 0.35));
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* ---------------- INDIVIDUAL MOTIONS ---------------- */
+.java {
+  top: 40px;
+  left: 60px;
+  animation: float1 7s infinite;
+}
+
+.spring {
+  top: 90px;
+  right: 70px;
+  animation: float2 8s infinite;
+}
+
+.angular {
+  bottom: 80px;
+  left: 70px;
+  animation: float3 9s infinite;
+}
+
+.docker {
+  bottom: 50px;
+  right: 60px;
+  animation: float1 10s infinite;
+}
+
+.kube {
+  top: 180px;
+  left: 170px;
+  animation: float2 11s infinite;
+}
+
+.aws {
+  top: 160px;
+  right: 160px;
+  animation: float3 12s infinite;
+}
+
+/* ---------------- FLOAT KEYFRAMES ---------------- */
+@keyframes float1 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+}
+
+@keyframes float2 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(14px) rotate(-2deg); }
+}
+
+@keyframes float3 {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+.hero-left-glass {
+  padding: 56px 56px 60px;
+  max-width: 520px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.10),
+    rgba(255, 255, 255, 0.04)
+  );
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  box-shadow:
+    0 0 60px rgba(0, 0, 0, 0.6),
+    inset 0 0 24px rgba(255, 255, 255, 0.05);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.btn-primary {
+  padding: 14px 28px;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.3px;
+
+  box-shadow:
+    0 0 24px rgba(37, 99, 235, 0.45),
+    inset 0 0 0 rgba(255,255,255,0);
+
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 36px rgba(37, 99, 235, 0.65);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-glass {
+  padding: 14px 28px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  color: #e5e7eb;
+  font-weight: 500;
+  font-size: 15px;
+
+  box-shadow:
+    inset 0 0 0 rgba(255,255,255,0),
+    0 0 0 rgba(0,0,0,0);
+
+  transition: all 0.25s ease;
+}
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.10);
+  box-shadow:
+    0 0 22px rgba(34, 211, 238, 0.25);
+  transform: translateY(-2px);
+}
+
+.btn {
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+

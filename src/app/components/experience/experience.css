@@ -1,0 +1,78 @@
+.experience {
+  padding: 120px 80px;
+  background: #000;
+  color: #e5e7eb;
+}
+
+.section-title {
+  font-size: 42px;
+  margin-bottom: 60px;
+}
+
+.experience-card {
+  max-width: 900px;
+  padding: 32px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.company {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.client {
+  font-weight: 400;
+  color: #9ca3af;
+  margin-left: 6px;
+}
+
+.role {
+  font-size: 15px;
+  color: #9ca3af;
+  margin-top: 4px;
+}
+
+.duration {
+  font-size: 14px;
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.points {
+  margin: 20px 0 18px 18px;
+  line-height: 1.7;
+}
+
+.points li {
+  margin-bottom: 10px;
+}
+
+.tech {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.tech span {
+  color: #e5e7eb;
+  font-weight: 500;
+}
+
+.experience-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.02)
+  );
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 32px;
+  margin-bottom: 32px;
+}
+

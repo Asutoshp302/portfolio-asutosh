@@ -1,0 +1,74 @@
+.links {
+  padding: 120px 80px;
+  background: #000;
+  color: #fff;
+}
+
+.links h2 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+/* Glass container */
+.links-glass {
+  max-width: 960px;
+  padding: 36px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Grid */
+.links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* Link pills */
+.links-grid a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 14px 22px;
+  border-radius: 999px;
+
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  color: #e5e7eb;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.links-grid a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Logo */
+.links-grid img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.85;
+  filter: grayscale(100%);
+}
+
+@media (max-width: 768px) {
+  .links-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .link-card {
+    padding: 14px;
+  }
+}
